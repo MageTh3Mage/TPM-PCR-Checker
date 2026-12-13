@@ -48,8 +48,6 @@ dotnet publish src/TpmPcrChecker.Gui/TpmPcrChecker.Gui.csproj -c Release -r win-
 
 ```text
 ├── TpmPcrChecker.sln
-├── publish/
-│   └── TPM PCR.exe
 └── src/
     ├── TpmPcrChecker.Core/
     │   ├── TbsNative.cs              # P/Invoke bindings & TPM 2.0 command/response handling
