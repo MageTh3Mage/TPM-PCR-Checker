@@ -1,0 +1,10 @@
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\TpmPcrChecker.Core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\TpmPcrChecker.Core.AssemblyInfoInputs.cache
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\TpmPcrChecker.Core.AssemblyInfo.cs
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\TpmPcrChecker.Core.csproj.CoreCompileInputs.cache
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\bin\Release\net8.0-windows\TpmPcrChecker.Core.deps.json
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\bin\Release\net8.0-windows\TpmPcrChecker.Core.dll
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\TpmPcrChecker.Core.csproj.AssemblyReference.cache
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\TpmPcrChecker.Core.dll
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\refint\TpmPcrChecker.Core.dll
+c:\Users\Administrator\Desktop\Arcanium\TpmPcrChecker\src\TpmPcrChecker.Core\obj\Release\net8.0-windows\ref\TpmPcrChecker.Core.dll

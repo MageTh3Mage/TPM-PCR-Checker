@@ -1,0 +1,161 @@
+{
+  "format": 1,
+  "restore": {
+    "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Gui\\TpmPcrChecker.Gui.csproj": {}
+  },
+  "projects": {
+    "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Core\\TpmPcrChecker.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Core\\TpmPcrChecker.Core.csproj",
+        "projectName": "TpmPcrChecker.Core",
+        "projectPath": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Core\\TpmPcrChecker.Core.csproj",
+        "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.6, )",
+              "autoReferenced": true
+            },
+            "System.Diagnostics.EventLog": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
+        }
+      }
+    },
+    "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Gui\\TpmPcrChecker.Gui.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Gui\\TpmPcrChecker.Gui.csproj",
+        "projectName": "TpmPcrChecker",
+        "projectPath": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Gui\\TpmPcrChecker.Gui.csproj",
+        "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Gui\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Core\\TpmPcrChecker.Core.csproj": {
+                "projectPath": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Core\\TpmPcrChecker.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.6, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jy/MiQMGqxI=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\Administrator\\Desktop\\Arcanium\\TpmPcrChecker\\src\\TpmPcrChecker.Gui\\TpmPcrChecker.Gui.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.6\\microsoft.net.illink.tasks.8.0.6.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.diagnostics.eventlog\\8.0.0\\system.diagnostics.eventlog.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

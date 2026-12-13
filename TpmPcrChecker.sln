@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TpmPcrChecker.Core", "src\TpmPcrChecker.Core\TpmPcrChecker.Core.csproj", "{B7E2A110-1F1A-4D2B-9A11-100000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TpmPcrChecker.Gui", "src\TpmPcrChecker.Gui\TpmPcrChecker.Gui.csproj", "{B7E2A110-1F1A-4D2B-9A11-100000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TpmPcrChecker.Tests", "tests\TpmPcrChecker.Tests\TpmPcrChecker.Tests.csproj", "{B7E2A110-1F1A-4D2B-9A11-100000000004}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7E2A110-1F1A-4D2B-9A11-100000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E2A110-1F1A-4D2B-9A11-100000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EFA3C15-14DE-46B2-BC0A-C9BD3F4CCDDD}
+	EndGlobalSection
+EndGlobal
